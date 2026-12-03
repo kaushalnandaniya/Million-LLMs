@@ -40,6 +40,8 @@ All models are strictly evaluated on the official TREC Development set (`48,300`
 
 Full model-by-model ablation tables and architectural insights are documented in [`results/ablation_summary.md`](results/ablation_summary.md).
 
+The complete write-up (method, experiments, ablations and discussion) is in the [project report](docs/project_report.pdf).
+
 ---
 
 ## Interactive Query Router CLI
@@ -128,6 +130,7 @@ Million-LLMs/
 ├── requirements.txt                # Python package dependencies
 ├── docs/
 │   ├── project_proposal.md         # Formal course project proposal
+│   ├── project_report.pdf          # Final project report (PDF)
 │   └── architecture.md             # Feature vector engineering and mathematical details
 ├── presentation/
 │   ├── slides.tex                  # LaTeX Beamer presentation (16:9 widescreen)
